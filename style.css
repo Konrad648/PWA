@@ -1,0 +1,73 @@
+/* ======= TŁO I OGÓLNY WYGLĄD ======= */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #4fa3ff, #1c1f26);
+    color: white;
+    text-align: center;
+}
+
+/* ======= NAGŁÓWEK ======= */
+header {
+    padding: 20px;
+    font-size: 26px;
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(4px);
+}
+
+/* ======= GŁÓWNY BOX ======= */
+.weather {
+    margin-top: 30px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+    width: 90%;
+    max-width: 360px;
+    margin-left: auto;
+    margin-right: auto;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+/* ======= INPUT ======= */
+input {
+    margin-top: 15px;
+    padding: 12px;
+    width: 80%;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+/* ======= PRZYCISK ======= */
+button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    font-size: 16px;
+    background: #007bff;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #005fcc;
+}
+
+/* ======= INF O POGODZIE ======= */
+.weather_info {
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 26px;
+}
+
+/* ======= RESPONSYWNOŚĆ — iPHONE 5 / SE ======= */
+@media (max-width: 320px) {
+    header { font-size: 20px; }
+    .weather { padding: 15px; }
+    input, button { font-size: 14px; }
+}

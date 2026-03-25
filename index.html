@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    
+<link rel="stylesheet" href="style.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aplikacja pogodowa</title>
+    <script src="https://kit.fontawesome.com/0bb3b4cf61.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header>
+    <h1>aplikacja pogodowa</h1>
+</header>
+
+<main>
+<section class="weather">
+
+    <!-- miasto -->
+    <div class="city_name">
+        <i class="fa-solid fa-location-pin"></i>
+        <p class="city"></p>
+    </div>
+
+    <!-- wyszukiwarka -->
+    <div class="search">
+        <i class="fa-solid fa-magnifying-glass-location"></i>
+        <input class="search_input" type="text" placeholder="podaj nazwe miasta">
+    </div>
+
+    <!-- gB�wne informacje -->
+    <div class="info">
+
+        <div class="info_top">
+            <div class="left">
+                <p class="temp"></p>
+            </div>
+
+            <div class="right">
+                <p class="date"></p>
+
+                <div class="weather_description">
+                    <p class="description"></p>
+                    <p class="feels_like"></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- dolne dane pogodowe -->
+        <div class="info_bottom">
+
+            <div class="info_bottom_data">
+                <p><i class="fa-solid fa-wind"></i> wiatr</p>
+                <p class="wind_speed"></p>
+            </div>
+
+            <div class="info_bottom_data">
+                <p><i class="fa-solid fa-arrows-down-to-line"></i> cisnienie</p>
+                <p class="pressure"></p>
+            </div>
+
+            <div class="info_bottom_data">
+                <p><i class="fa-solid fa-droplet"></i> wilgotnosc</p>
+                <p class="humidity"></p>
+            </div>
+
+            <div class="info_bottom_data">
+                <p><i class="fa-regular fa-cloud"></i> zachmurzenie</p>
+                <p class="clouds"></p>
+            </div>
+
+            <div class="info_bottom_data">
+                <p><i class="fa-solid fa-eye"></i> widocznosc</p>
+                <p class="visibility"></p>
+            </div>
+
+            <div class="info_bottom_data">
+                <p><i class="fa-solid fa-cloud-rain"></i> opady</p>
+                <p class="rain"></p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+</main>
+
+<footer>
+    <h1>merito 2026</h1>
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>
